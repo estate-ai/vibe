@@ -34,7 +34,7 @@ export default function Home() {
             center.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
+        <div className="flex md:flex-col gap-4 text-base font-medium sm:flex-row">
           <a
             className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
             href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
@@ -57,6 +57,96 @@ export default function Home() {
             rel="noopener noreferrer"
           >
             Documentation
+          </a>
+          <a
+            className="flex h-12 w-full items-center justify-center rounded-full bg-blue-600 px-5 text-white transition-colors hover:bg-blue-700 md:w-[180px] font-bold"
+            href="/gemini-1"
+          >
+            Gemini-1 바로가기 →
+          </a>
+          <a
+            className="flex h-12 w-full items-center justify-center rounded-full bg-indigo-600 px-5 text-white transition-colors hover:bg-indigo-700 md:w-[180px] font-bold"
+            href="/opus-3"
+          >
+            Opus-3 바로가기 →
+          </a>
+          <a
+            className="flex h-12 w-full items-center justify-center rounded-full bg-purple-600 px-5 text-white transition-colors hover:bg-purple-700 md:w-[180px] font-bold"
+            href="/sonnet-4"
+          >
+            Sonnet-4 바로가기 →
+          </a>
+          <a
+            className="flex h-12 w-full items-center justify-center rounded-full bg-zinc-950 px-5 text-white transition-colors hover:bg-zinc-800 md:w-[180px] font-bold dark:bg-white dark:text-black dark:hover:bg-zinc-200"
+            href="/gemini-2"
+          >
+            Gemini-2 바로가기 →
+          </a>
+          <a
+            className="flex h-12 w-full items-center justify-center rounded-full bg-cyan-600 px-5 text-white transition-colors hover:bg-cyan-700 md:w-[180px] font-bold"
+            href="/gemini-pro-5"
+          >
+            Gemini-Pro-5 바로가기 →
+          </a>
+          <a
+            className="flex h-12 w-full items-center justify-center rounded-full bg-stone-700 px-5 text-white transition-colors hover:bg-stone-800 md:w-[200px] font-bold"
+            href="/gpt-5-4-mini-7"
+          >
+            GPT-5-4-Mini-7 바로가기 →
+          </a>
+          <a
+            className="flex h-12 w-full items-center justify-center rounded-full bg-emerald-600 px-5 text-white transition-colors hover:bg-emerald-700 md:w-[190px] font-bold"
+            href="/gpt-5-5-6"
+          >
+            GPT-5-5-6 바로가기 →
+          </a>
+          <a
+            className="flex h-12 w-full items-center justify-center rounded-full bg-rose-600 px-5 text-white transition-colors hover:bg-rose-700 md:w-[190px] font-bold"
+            href="/gemini-9"
+          >
+            Gemini-9 바로가기 →
+          </a>
+          <a
+            className="flex h-12 w-full items-center justify-center rounded-full bg-rose-600 px-5 text-white transition-colors hover:bg-rose-700 md:w-[180px] font-bold"
+            href="/gemini-8"
+          >
+            Gemini-8 바로가기 →
+          </a>
+          <a
+            className="flex h-12 w-full items-center justify-center rounded-full bg-blue-600 px-5 text-white transition-colors hover:bg-blue-700 md:w-[180px] font-bold"
+            href="/gemini-10"
+          >
+            Gemini-10 바로가기 →
+          </a>
+          <a
+            className="flex h-12 w-full items-center justify-center rounded-full bg-indigo-600 px-5 text-white transition-colors hover:bg-indigo-700 md:w-[180px] font-bold"
+            href="/gemini-11"
+          >
+            Gemini-11 바로가기 →
+          </a>
+          <a
+            className="flex h-12 w-full items-center justify-center rounded-none bg-blue-600 px-5 text-white transition-colors hover:bg-blue-700 md:w-[180px] font-bold"
+            href="/gemini-12"
+          >
+            Gemini-12 바로가기 →
+          </a>
+          <a
+            className="flex h-12 w-full items-center justify-center rounded-md bg-indigo-600 px-5 text-white transition-colors hover:bg-indigo-700 md:w-[180px] font-bold"
+            href="/gemini-13"
+          >
+            Gemini-13 바로가기 →
+          </a>
+          <a
+            className="flex h-12 w-full items-center justify-center rounded-none bg-indigo-600 px-5 text-white transition-colors hover:bg-indigo-700 md:w-[180px] font-bold"
+            href="/gemini-14"
+          >
+            Gemini-14 바로가기 →
+          </a>
+          <a
+            className="flex h-12 w-full items-center justify-center rounded-lg bg-blue-600 px-5 text-white transition-colors hover:bg-blue-700 md:w-[180px] font-bold"
+            href="/gemini-15"
+          >
+            Gemini-15 바로가기 →
           </a>
         </div>
       </main>
